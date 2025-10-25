@@ -1,0 +1,82 @@
+# ------------------------
+# Python
+# ------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints
+
+# ------------------------
+# PyTorch
+# ------------------------
+# Model weights and checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# TensorBoard logs
+runs/
+logs/
+events.out.tfevents.*
+
+# ------------------------
+# Data and Datasets
+# ------------------------
+data/
+datasets/
+*.csv
+*.tsv
+*.npz
+*.npy
+*.pkl
+*.h5
+*.jsonl
+
+# ------------------------
+# Temporary / Cache files
+# ------------------------
+*.log
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+
+# ------------------------
+# IDE / Editor
+# ------------------------
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ------------------------
+# Build / Distribution
+# ------------------------
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ------------------------
+# Others
+# ------------------------
+# If using wandb, MLflow, or Hugging Face
+wandb/
+mlruns/
+huggingface/
+cache/
+checkpoints/
+outputs/
