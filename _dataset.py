@@ -15,9 +15,9 @@ path = pathlib.Path("../neural_network_learning/datasets/santander")
 
 def _load_dataset(device = "cpu"):
     ## Training Dataset
-    train = pd.read_csv(path / 'train.csv')
-    X = train.drop(['ID_code', 'target'], axis = 1).values # Feature :: 01
-    y = train['target'].values # Label :: 01
+    train = pl.read_csv(path / 'train.csv')
+    X = train.drop(['ID_code', 'target']).to_numpy() # Feature :: 01
+    y = train['target'].to_numpy() # Label :: 01
 
     X_tensor = torch.tensor(X, dtype = torch.float32, device = device)
     y_tensor = torch.tensor(y, dtype = torch.float32, device = device)
@@ -28,10 +28,10 @@ def _load_dataset(device = "cpu"):
     ])
 
     ## Testing Dataset
-    test = pd.read_csv(path / 'test.csv')
+    test = pl.read_csv(path / 'test.csv')
     test_ids = test["ID_code"]
 
-    X_test = test.drop(['ID_code'], axis = 1).values
+    X_test = test.drop(['ID_code']).to_numpy()
 
     X_test_tensor = torch.tensor(X_test, dtype = torch.float32, device = device)
     y_test_tensor = torch.tensor(y, dtype = torch.float32, device = device)
